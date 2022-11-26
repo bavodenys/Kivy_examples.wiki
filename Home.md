@@ -4,3 +4,4 @@ Examples:
 - Login window
 - Pin window
 - PatternPin window
+- WorkOutTimer
