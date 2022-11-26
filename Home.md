@@ -5,4 +5,5 @@ Examples:
 - PatternPin window
 - Photo viewer
 - Pin window
+- Sport logger
 - WorkOutTimer
